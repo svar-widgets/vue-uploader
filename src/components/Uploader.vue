@@ -4,7 +4,7 @@ defineOptions({ name: "UploaderUploader" });
 import { ref, onMounted, provide, inject } from "vue";
 import { locale, uid } from "@svar-ui/lib-dom";
 import { asDirective } from "@svar-ui/lib-vue";
-import { apiKey } from "../helpers/consts";
+import { apiKey } from "../helpers/consts.js";
 import { en } from "@svar-ui/uploader-locales";
 
 const data = defineModel("data", { default: () => [] });

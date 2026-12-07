@@ -1,6 +1,6 @@
 import Uploader from "./components/Uploader.vue";
 import UploaderList from "./components/UploaderList.vue";
-import { apiKey } from "./helpers/consts";
+import { apiKey } from "./helpers/consts.js";
 
 export { Uploader, UploaderList, apiKey };
 

@@ -23,3 +23,6 @@ dist-demos
 *.njsproj
 *.sln
 *.sw?
+
+tests/test-base
+tests/test-results
